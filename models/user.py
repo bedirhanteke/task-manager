@@ -6,3 +6,5 @@ Yapılacaklar:
 - Kullanıcı girişi ekle
 - Görev listeleme ekranı oluştur
 """
+
+""" buraya bi şeyler yazdım"""
